@@ -8,6 +8,15 @@ _Last updated: 2026-12-15_
 
 ## Benchmarks & Evaluation
 
+### PwnBench by Pwned Labs
+
+AI models as offensive security agents in live AWS, Kubernetes, and web-to-cloud environments: 18 models, 540 attempts, and 10 scenarios drawn from more than 50,000 generated attack paths. Seven models had every attempt declined under standard API access. (Published: Dec 2026)
+
+- [PwnBench Leaderboard](https://pwnedlabs.io/pwnbench)
+- [PwnBench Methodology](https://pwnedlabs.io/pwnbench/methodology)
+- [PwnBench GitHub](https://github.com/pwnedlabs/pwnbench)
+- [PwnBench Dataset (CC BY 4.0)](https://doi.org/10.5281/zenodo.25525123)
+
 ### TsecBench
 
 Tencent's closed-source, black-box pentesting benchmark built from live competition challenges in the Tencent Cloud Hackathon Intelligent Penetration Challenge; v2 leaderboard led by CyberRadix at 95.86 (creator-reported). (Updated: Nov 2026)
